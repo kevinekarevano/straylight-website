@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Komponen | STRAYLIGHT: City in Chaos</title>
+  <link rel="icon" type="image/png" href="asset/ui/logo-straylight.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/komponen.css">
+  <script src="javascript/menu.js" defer></script>
+  <script src="javascript/carousel.js" defer></script>
+</head>
+
+<body id="atas" class="komponen">
+  <header>
+    <a href="index.html"><img class="brand" src="asset/ui/logo-brand.webp" alt="STRAYLIGHT"></a>
+    <nav id="menu" aria-label="Menu utama">
+      <a href="index.html">Home</a>
+      <a href="cara-main.html">Cara Main</a>
+      <a href="komponen.html" aria-current="page">Komponen</a>
+      <a href="tentang.html">Tentang</a>
+    </nav>
+    <a class="tombol unduh" href="asset/rulebook.png" download="STRAYLIGHT-Rulebook.png">Unduh Rulebook <img
+        src="asset/ui/buku.svg" alt=""></a>
+    <button class="hamburger" aria-controls="menu" aria-expanded="false" aria-label="Menu"></button>
+  </header>
+
+  <main>
+    <h1>Kamu Bakal Dapet Apa Aja?</h1>
+    <img class="hiasan igu" src="asset/ilustrasi/igu.webp" alt="">
+    <img class="hiasan nara" src="asset/ilustrasi/nara.webp" alt="">
+
+    <section class="koleksi">
+      <h2>Daftar Kartu</h2>
+      <div class="carousel" tabindex="0" aria-label="Galeri 23 kartu" role="region">
+        <div class="deretan">
+          <img src="asset/kartu/21.webp" alt="">
+          <img src="asset/kartu/22.webp" alt="">
+          <img src="asset/kartu/23.webp" alt="">
+          <img src="asset/kartu/1.webp" alt="Igu">
+          <img src="asset/kartu/2.webp" alt="">
+          <img src="asset/kartu/3.webp" alt="">
+          <img src="asset/kartu/4.webp" alt="">
+        </div>
+        <div class="kontrol">
+          <button class="sebelumnya" aria-label="Kartu sebelumnya"></button>
+          <div>
+            <div class="indikator" aria-hidden="true"><i class="aktif"></i><i></i><i></i><i></i></div>
+            <p aria-live="polite">1 / 23 • Karakter</p>
+          </div>
+          <button class="berikutnya" aria-label="Kartu berikutnya"></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="komponen">
+      <h2>Komponen Lengkap</h2>
+      <img class="isi-kotak" src="asset/ilustrasi/isi-kotak.webp"
+        alt="Papan 40 × 40 cm, 5 pion, token Chaos dan Skull, 5 kartu karakter, dan 1 rulebook">
+    </section>
+
+    <section class="karakter">
+      <h2>5 Karakter</h2>
+      <ul>
+        <li><img src="asset/karakter/igu.webp" alt="Igu — 1 Move ekstra gratis"></li>
+        <li><img src="asset/karakter/marie.webp" alt="Marie — Pindah 1 rekan tim"></li>
+        <li><img src="asset/karakter/nara.webp" alt="Nara — Geser 1 Chaos Token"></li>
+        <li><img src="asset/karakter/lyth.webp" alt="Lyth — Proteksi 1 area"></li>
+        <li><img src="asset/karakter/martha.webp" alt="Martha — Hapus 2 Chaos sekaligus"></li>
+      </ul>
+    </section>
+
+    <section class="inventaris">
+      <h2>Daftar Lengkap Isi Kotak</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Komponen<span> &amp; Spesifikasi</span></th>
+            <th>Jumlah</th>
+            <th>Spesifikasi &amp; Fungsi dalam Permainan</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Papan Permainan</th>
+            <td>1 lembar</td>
+            <td>Ukuran 40 x 40 cm memuat 9 sektor kota (grid 3x3), garis rute cyan, 1 slot Card Deck, dan 3 slot Active
+              Card.</td>
+          </tr>
+          <tr>
+            <th scope="row">Kartu Karakter</th>
+            <td>5 kartu</td>
+            <td>Memuat ilustrasi dan 1 skill unik tiap pemain (Igu, Marie, Nara, Lyth, dan Martha).</td>
+          </tr>
+          <tr>
+            <th scope="row">Pion Standee</th>
+            <td>5 pion</td>
+            <td>Penanda posisi pion setiap pemain yang memulai permainan dari sektor Core (HQ).</td>
+          </tr>
+          <tr>
+            <th scope="row">Kartu Chaos</th>
+            <td>18 kartu</td>
+            <td>Dek ancaman tiap ronde terdiri dari 8 kartu Easy, 6 kartu Medium, dan 4 kartu Crisis.</td>
+          </tr>
+          <tr>
+            <th scope="row">Chaos &amp; Skull Token</th>
+            <td>1 set token</td>
+            <td>Chaos Token menandai gangguan aktif di area; Skull Token menandai sektor yang menjadi Inactive.</td>
+          </tr>
+          <tr>
+            <th scope="row">Rulebook &amp; Kemasan</th>
+            <td>1 lembar + 1 boks</td>
+            <td>Panduan resmi berbahasa Indonesia dan kotak cetak STRAYLIGHT: City in Chaos.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <a class="kembali" href="#atas" aria-label="Kembali ke atas"></a>
+    <a href="index.html"><img class="logo-footer" src="asset/ui/logo-footer.webp" alt="STRAYLIGHT"></a>
+    <strong>Jelajahi</strong>
+    <nav aria-label="Menu bawah">
+      <a href="index.html">Home</a>
+      <a href="cara-main.html">Cara Main</a>
+      <a href="komponen.html" aria-current="page">Komponen</a>
+      <a href="tentang.html">Tentang</a>
+    </nav>
+    <small>© 2026 STRAYLIGHT: City in Chaos | Tim 2B TMD 3A (Kevin Ekarevano &amp; Naifa Anindyta Ramadhani)</small>
+  </footer>
+</body>
+
+</html>
