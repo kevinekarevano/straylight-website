@@ -1,0 +1,592 @@
+.home {
+  background: linear-gradient(#11113e, #29237c 58.74%, #417dc9);
+}
+.home main::before {
+  background-position: 0 0;
+  background-size: 100% 100%;
+  top: 355.7rem;
+  right: auto;
+  bottom: auto;
+  left: -67rem;
+  width: 154rem;
+  height: 273.8rem;
+  transform-origin: 0 0;
+  transform: rotate(-90deg);
+}
+.hero {
+  height: 83.4rem;
+  padding: 41.6rem 0 0 8rem;
+  text-align: left;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: -1.7rem;
+  left: 50%;
+  width: 100vw;
+  transform: translateX(-50%);
+  z-index: -1;
+  background: url("../asset/ilustrasi/langit-desktop.webp") center / 144rem 100% repeat-x;
+}
+.hero > img,
+.hero .tombol {
+  position: absolute;
+}
+.logo {
+  top: 14rem;
+  left: 6.8rem;
+  width: 45.6rem;
+  height: 28.6rem;
+  object-fit: contain;
+}
+.hero h1 {
+  font-size: 3.6rem;
+  line-height: 4.4rem;
+  width: 62rem;
+}
+.hero p {
+  color: #d3dce6;
+  margin-top: 1.4rem;
+  width: 56rem;
+  font-size: 1.8rem;
+  line-height: 2.7rem;
+}
+.kartu-hero {
+  width: 93rem;
+  left: 69rem;
+  top: 23rem;
+}
+.hero .tombol {
+  top: 59.6rem;
+  left: 8rem;
+  width: 37.54rem;
+  height: 7.03rem;
+  font-size: 2.4rem;
+  padding-right: 1.4rem;
+}
+.ringkasan {
+  height: 131.7rem;
+  padding-top: 9rem;
+}
+.ringkasan::before {
+  content: "";
+  position: absolute;
+  top: -0.4rem;
+  left: 50%;
+  width: 100vw;
+  transform: translateX(-50%);
+  height: 139.2rem;
+  background: url("../asset/ilustrasi/latar-desktop.webp") center / 144rem 100% repeat-x;
+}
+.papan {
+  position: absolute;
+  width: 136.667rem;
+  top: 7.167rem;
+  left: -39.77rem;
+}
+.deskripsi {
+  position: absolute;
+  top: 78.3rem;
+  left: 67.13rem;
+  width: 65.95rem;
+  color: #e2e8f0;
+  font-size: 2rem;
+  line-height: 3.1rem;
+}
+.deskripsi img {
+  width: 56.46rem;
+  height: 20.6rem;
+  margin: 0 auto 2.27rem;
+}
+.info {
+  position: relative;
+  z-index: 0;
+  display: grid;
+  grid-template-columns: 32.983rem 32.983rem 25.434rem auto;
+  height: 23.7rem;
+  padding: 3.22rem 0 0 17.44rem;
+  text-align: left;
+  font-size: 2.8rem;
+  font-weight: 400;
+}
+.info::before {
+  content: "";
+  position: absolute;
+  top: -0.9rem;
+  left: 50%;
+  width: 100vw;
+  transform: translateX(-50%);
+  height: 16rem;
+  z-index: -1;
+  background: url("../asset/ilustrasi/info-desktop.webp") center / 100% 100%;
+}
+dt {
+  font-size: 5.6rem;
+  font-weight: 700;
+  color: var(--kuning);
+  line-height: 4.2rem;
+  transform: translateY(-0.035em);
+}
+.fitur {
+  height: 102.4rem;
+}
+.fitur ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 4.8rem 8rem;
+  margin-top: 6rem;
+  font-size: 2.2rem;
+  line-height: 3.2rem;
+  text-align: left;
+}
+.fitur li {
+  position: relative;
+  width: 60rem;
+  padding-left: 16.1rem;
+  min-height: 14.3rem;
+  display: flex;
+  align-items: center;
+}
+.fitur li:nth-child(2) {
+  width: 60.7rem;
+  padding-left: 16.8rem;
+  min-height: 13.3rem;
+}
+.fitur li:last-child {
+  width: 59.8rem;
+  padding-left: 15.9rem;
+  min-height: 13.1rem;
+}
+.fitur li img {
+  position: absolute;
+  left: -1.4rem;
+  width: 13.4rem;
+}
+.fitur .pabrik {
+  width: 16.3rem;
+}
+.fitur .lab {
+  width: 15.5rem;
+}
+.pintasan {
+  --tepi: 0.176rem;
+  position: absolute;
+  top: 58.2rem;
+  left: 0;
+  right: 0;
+  height: 7.3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11.2rem;
+  font-size: 2.4rem;
+  font-weight: 600;
+}
+.pintasan::before {
+  content: "";
+  position: absolute;
+  left: calc(50% - 3.47rem);
+  transform: translateX(-50%);
+  width: 0.9rem;
+  height: 100%;
+  background: radial-gradient(ellipse 0.07rem 50%, #fdfced, transparent), radial-gradient(ellipse closest-side, rgba(191, 242, 255, 0.42), transparent);
+}
+.pintasan a {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  width: 29.454rem;
+  height: 6.326rem;
+  border-radius: 5rem;
+  background: rgba(30, 44, 74, 0.63);
+  white-space: nowrap;
+}
+.pintasan a::before {
+  content: "";
+  position: absolute;
+  top: calc(-1 * var(--tepi));
+  right: calc(-1 * var(--tepi));
+  bottom: calc(-1 * var(--tepi));
+  left: calc(-1 * var(--tepi));
+  padding: var(--tepi);
+  border-radius: inherit;
+  background: linear-gradient(90deg, #ffe72a, #fdfced 43.75%, #ffe72a);
+  mask:
+    linear-gradient(white 0 0) content-box,
+    linear-gradient(white 0 0);
+  mask-composite: exclude;
+  pointer-events: none;
+}
+.pintasan a:last-child {
+  width: 36.39rem;
+  height: 5.148rem;
+  gap: 1.6rem;
+}
+.pintasan img {
+  width: 3.983rem;
+}
+.pintasan a:last-child img {
+  width: 2.81rem;
+}
+.nara {
+  left: 115rem;
+  top: -7.064rem;
+  width: 30.967rem;
+  height: 40.81rem;
+  transform: rotate(-7.68deg);
+}
+.marie {
+  left: 27.292rem;
+  top: 37.7rem;
+  width: 32.487rem;
+  height: 46.358rem;
+  transform: rotate(-167.29deg) scaleY(-1);
+}
+
+@media (max-width: 1099px) {
+  .home main::before {
+    top: 249.8rem;
+    right: auto;
+    bottom: auto;
+    left: -41rem;
+    width: 89.3rem;
+    height: 158.8rem;
+  }
+  .hero {
+    height: 49rem;
+    padding: 24.2rem 0 0 3.2rem;
+  }
+  .hero::before {
+    bottom: -0.8rem;
+    background-image: url("../asset/ilustrasi/langit-tablet.webp");
+    background-size: 76.8rem 100%;
+  }
+  .logo {
+    top: 8.4rem;
+    left: 2.4rem;
+    width: 26.45rem;
+    height: 16.6rem;
+  }
+  .hero h1 {
+    font-size: 2.4rem;
+    line-height: 2.9rem;
+    width: 36.6rem;
+  }
+  .hero p {
+    margin-top: 1rem;
+    width: 34.4rem;
+    font-size: 1.4rem;
+    line-height: 2.1rem;
+  }
+  .kartu-hero {
+    width: 49.3rem;
+    left: 38.34rem;
+    top: 12.06rem;
+  }
+  .hero .tombol {
+    top: 42rem;
+    left: 3.2rem;
+    width: 24.78rem;
+    height: 4.64rem;
+    font-size: 1.584rem;
+    padding-right: 0.9rem;
+  }
+  .ringkasan {
+    height: 103.9rem;
+    padding-top: 5.8rem;
+  }
+  .ringkasan::before {
+    top: -0.213rem;
+    height: 107.813rem;
+    background: url("../asset/ilustrasi/latar-tablet.webp") center / 76.8rem 100% repeat-x;
+  }
+  .papan {
+    width: 82rem;
+    top: 11.2rem;
+    left: -4rem;
+  }
+  .deskripsi {
+    top: 74.4rem;
+    left: 9.4rem;
+    width: 58rem;
+    font-size: 1.6rem;
+    line-height: 2.5rem;
+  }
+  .deskripsi img {
+    width: 28rem;
+    height: 10.2rem;
+    margin: 0 auto 1.8rem;
+  }
+  .info {
+    grid-template-columns: 18.008rem 18.008rem 14rem auto;
+    height: 14rem;
+    padding: 1.818rem 0 0 8.953rem;
+    font-size: 1.5rem;
+  }
+  .info::before {
+    top: -0.8rem;
+    height: 9.4rem;
+    background: url("../asset/ilustrasi/info-tablet.webp") center / 100% 100%;
+  }
+  dt {
+    font-size: 2.8rem;
+    line-height: 2.1rem;
+  }
+  .fitur {
+    height: 66.4rem;
+  }
+  .fitur ol {
+    gap: 3.4rem 4.9rem;
+    margin-top: 4.4rem;
+    font-size: 1.6rem;
+    line-height: 2.3rem;
+  }
+  .fitur li {
+    width: 31.9rem;
+    padding-left: 8.3rem;
+    min-height: 8.87rem;
+  }
+  .fitur li:nth-child(2) {
+    width: 33.56rem;
+    padding-left: 9.96rem;
+    min-height: 8.246rem;
+  }
+  .fitur li:last-child {
+    width: 37.5rem;
+    padding-left: 9.5rem;
+    min-height: 8.1rem;
+  }
+  .fitur li img {
+    left: -0.868rem;
+    width: 8.308rem;
+  }
+  .fitur .pabrik {
+    width: 10.106rem;
+  }
+  .fitur .lab {
+    width: 9.61rem;
+  }
+  .pintasan {
+    --tepi: 0.134rem;
+    top: 39.1rem;
+    height: 5.548rem;
+    gap: 8.512rem;
+    font-size: 1.824rem;
+  }
+  .pintasan::before {
+    left: calc(50% - 2.638rem);
+  }
+  .pintasan a {
+    gap: 0.45rem;
+    width: 22.43rem;
+    height: 4.81rem;
+  }
+  .pintasan a:last-child {
+    gap: 1.22rem;
+    width: 27.7rem;
+    height: 3.98rem;
+  }
+  .pintasan img {
+    width: 3rem;
+  }
+  .pintasan a:last-child img {
+    width: 2.1rem;
+  }
+  .nara {
+    left: 60.2rem;
+    top: -4.4rem;
+    width: 16.722rem;
+    height: 22.037rem;
+    transform: rotate(-7.68deg);
+  }
+  .marie {
+    left: 13.408rem;
+    top: 25.631rem;
+    width: 15.594rem;
+    height: 22.252rem;
+    transform: rotate(-167.29deg) scaleY(-1);
+  }
+}
+
+@media (max-width: 639px) {
+  .home main::before {
+    top: 143.2rem;
+    right: auto;
+    bottom: auto;
+    left: -15.1rem;
+    width: 69.3rem;
+    height: 123.2rem;
+  }
+  .hero {
+    height: 61.1rem;
+    padding: 18.4rem 0 0;
+    text-align: center;
+  }
+  .hero::before {
+    bottom: -0.5rem;
+    background-image: url("../asset/ilustrasi/langit-mobile.webp");
+    background-size: 39rem 100%;
+  }
+  .hero .logo,
+  .hero .tombol {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  .logo {
+    top: 6.6rem;
+    width: 21.9rem;
+    height: 13.7rem;
+  }
+  .hero h1 {
+    font-size: 2.2rem;
+    line-height: 2.8rem;
+    width: 35rem;
+    margin: auto;
+  }
+  .hero p {
+    margin-left: auto;
+    margin-right: auto;
+    width: 34rem;
+    line-height: 2rem;
+  }
+  .kartu-hero {
+    width: 38.13rem;
+    left: calc(50% - 15.42rem);
+    top: 31.87rem;
+  }
+  .hero .tombol {
+    top: 53.4rem;
+    width: 21.97rem;
+    height: 4.12rem;
+    font-size: 1.405rem;
+    padding-right: 0.8rem;
+  }
+  .ringkasan {
+    height: 66.9rem;
+    padding-top: 3.2rem;
+  }
+  .ringkasan::before {
+    top: -0.108rem;
+    height: 72.329rem;
+    background: url("../asset/ilustrasi/latar-mobile.webp") center / 39rem 100% repeat-x;
+  }
+  .papan {
+    width: 40.29rem;
+    top: 7.08rem;
+    left: -2.41rem;
+  }
+  .deskripsi {
+    top: 40.6rem;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 35rem;
+    font-size: 1.4rem;
+    line-height: 2.1rem;
+  }
+  .deskripsi img {
+    width: 19.5rem;
+    height: 7.4rem;
+    margin: 0 auto 1.4rem;
+  }
+  .info {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 5.2rem);
+    align-items: center;
+    height: 17.2rem;
+    padding: 1rem 5.1rem 0;
+    text-align: center;
+    font-size: 1.2rem;
+    line-height: 1.6rem;
+  }
+  .info::before {
+    top: -3.2rem;
+    height: 18.8rem;
+    background: url("../asset/ilustrasi/info-mobile.webp") center / 100% 100%;
+  }
+  dt {
+    font-size: 1.5rem;
+    line-height: 1.9rem;
+    margin-bottom: 0.2rem;
+    transform: none;
+  }
+  .fitur {
+    height: 57.5rem;
+  }
+  .fitur ol {
+    gap: 1.85rem;
+    margin-top: 2.2rem;
+    font-size: 1.4rem;
+    line-height: 2rem;
+  }
+  .fitur li {
+    width: 35rem;
+    padding-left: 8.8rem;
+    min-height: 7.15rem;
+  }
+  .fitur li:nth-child(2) {
+    width: 35rem;
+    padding-left: 8.8rem;
+    min-height: 6.65rem;
+  }
+  .fitur li:last-child {
+    width: 35rem;
+    padding-left: 8.8rem;
+    min-height: 6.6rem;
+  }
+  .fitur li img {
+    left: -0.5rem;
+    width: 6.7rem;
+  }
+  .fitur p {
+    width: 26rem;
+  }
+  .fitur .mall {
+    left: 0.3rem;
+  }
+  .fitur .pabrik {
+    width: 8.15rem;
+  }
+  .fitur .lab {
+    width: 7.75rem;
+  }
+  .pintasan {
+    --tepi: 0.15rem;
+    top: 33.5rem;
+    height: auto;
+    gap: 1.4rem;
+    font-size: 1.5rem;
+    flex-direction: column;
+  }
+  .pintasan::before {
+    display: none;
+  }
+  .pintasan a,
+  .pintasan a:last-child {
+    gap: 1rem;
+    width: 28rem;
+    height: 4.6rem;
+  }
+  .pintasan img,
+  .pintasan a:last-child img {
+    width: 2rem;
+  }
+  .nara {
+    left: 31.9rem;
+    top: -2.482rem;
+    width: 8.371rem;
+    height: 11.032rem;
+    transform: rotate(-7.68deg);
+  }
+  .marie {
+    left: 11.337rem;
+    top: 46.41rem;
+    width: 10.498rem;
+    height: 14.98rem;
+    transform: rotate(-167.29deg) scaleY(-1);
+  }
+}

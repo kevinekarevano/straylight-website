@@ -1,0 +1,313 @@
+.cerita {
+  height: 53.8rem;
+}
+.cerita p {
+  width: 104.8rem;
+  margin: 5.6rem auto 0;
+  color: #e2e8f0;
+  font-size: 2.4rem;
+  line-height: 3.8rem;
+}
+.proses {
+  height: 105.6rem;
+}
+.proses ol {
+  position: relative;
+  margin: 6.4rem auto 0;
+  width: 76rem;
+}
+.proses ol::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 1.6rem;
+  left: 50%;
+  height: 64.6rem;
+  width: 0.8rem;
+  transform: translateX(-50%);
+  background: linear-gradient(transparent, rgba(199, 217, 255, 0.6), transparent);
+  filter: blur(0.2rem);
+}
+.proses li {
+  height: 21.538rem;
+}
+.proses li::before {
+  content: "";
+  box-sizing: border-box;
+  display: block;
+  width: 3.138rem;
+  height: 3.138rem;
+  margin: 0 auto 1.2rem;
+  border: 0.588rem solid white;
+  border-radius: 50%;
+  background: #1e2c4a;
+}
+.proses h3 {
+  color: var(--kuning);
+  font-size: 2.4rem;
+  line-height: 3.2rem;
+  margin-bottom: 0.8rem;
+}
+.proses p {
+  font-size: 2rem;
+  line-height: 3rem;
+}
+.galeri {
+  height: 51.2rem;
+}
+.galeri div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6rem;
+  margin-top: 6rem;
+}
+.galeri img {
+  width: 37.6rem;
+  height: 25rem;
+  object-fit: cover;
+  outline: 0.4rem solid white;
+  border-radius: 0.8rem;
+}
+.kreator {
+  height: 67.6rem;
+}
+.kreator p {
+  margin-top: 2.4rem;
+  font-size: 1.8rem;
+  line-height: 2.7rem;
+}
+.kreator ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2.31rem;
+  width: 123.5rem;
+  margin: 4.8rem auto 0;
+  font-size: 2.4rem;
+  line-height: 3.1rem;
+  font-weight: 600;
+  color: #f8fafc;
+}
+.kreator img {
+  width: 5.145rem;
+}
+.lyth {
+  left: 30.49rem;
+  top: 95.6rem;
+  width: 42.409rem;
+  height: 50.283rem;
+  transform: rotate(-174.3deg) scaleY(-1);
+}
+.token {
+  left: 127.6rem;
+  top: 160.8rem;
+  width: 17.321rem;
+  height: 17.321rem;
+  transform: rotate(-18.44deg);
+}
+.martha {
+  left: 121rem;
+  top: 277.6rem;
+  width: 25.983rem;
+  height: 36.716rem;
+  transform: rotate(-11.72deg);
+}
+
+@media (max-width: 1099px) {
+  .cerita {
+    height: 37.1rem;
+  }
+  .cerita p {
+    width: 62rem;
+    margin: 3.2rem auto 0;
+    font-size: 1.6rem;
+    line-height: 2.6rem;
+  }
+  .proses {
+    height: 76.7rem;
+  }
+  .proses ol {
+    margin: 4rem auto 0;
+    width: 58rem;
+  }
+  .proses ol::before {
+    top: 1.2rem;
+    height: 48.3rem;
+  }
+  .proses li {
+    height: 16.1rem;
+  }
+  .proses li::before {
+    width: 2.4rem;
+    height: 2.4rem;
+    margin: 0 auto 1rem;
+  }
+  .proses h3 {
+    font-size: 2rem;
+    line-height: 2.7rem;
+    margin-bottom: 0.6rem;
+  }
+  .proses p {
+    font-size: 1.5rem;
+    line-height: 2.3rem;
+  }
+  .galeri {
+    height: 31.6rem;
+  }
+  .galeri div {
+    gap: 1.6rem;
+    margin-top: 3.6rem;
+  }
+  .galeri img {
+    width: 22.4rem;
+    height: 14.9rem;
+  }
+  .kreator {
+    height: 40.8rem;
+  }
+  .kreator p {
+    margin-top: 1.6rem;
+    font-size: 1.5rem;
+    line-height: 2.3rem;
+  }
+  .kreator ul {
+    gap: 1.4rem 1.2rem;
+    width: 70.4rem;
+    margin: 2.8rem auto 0;
+    font-size: 1.7rem;
+    line-height: 2.2rem;
+  }
+  .kreator img {
+    width: 2.675rem;
+  }
+  .lyth {
+    left: 13.247rem;
+    top: 54.403rem;
+    width: 15.14rem;
+    height: 17.951rem;
+    transform: rotate(-174.3deg) scaleY(-1);
+  }
+  .token {
+    left: 69.851rem;
+    top: 141.1rem;
+    width: 10.284rem;
+    height: 10.284rem;
+    transform: rotate(15.51deg);
+    outline-width: 0.348rem;
+  }
+  .martha {
+    left: 61.7rem;
+    top: 20.43rem;
+    width: 15.903rem;
+    height: 22.472rem;
+    transform: rotate(-11.72deg);
+  }
+}
+
+@media (max-width: 639px) {
+  .cerita {
+    height: 43.1rem;
+  }
+  .cerita p {
+    width: 35rem;
+    margin: 3rem auto 0;
+    font-size: 1.4rem;
+    line-height: 2.1rem;
+  }
+  .proses {
+    height: 67.4rem;
+  }
+  .proses ol {
+    margin: 3.4rem auto 0;
+    width: 34rem;
+  }
+  .proses ol::before {
+    top: 1rem;
+    height: 43.8rem;
+  }
+  .proses li {
+    height: 14.6rem;
+  }
+  .proses li::before {
+    width: 2rem;
+    height: 2rem;
+  }
+  .proses h3 {
+    font-size: 1.6rem;
+    line-height: 2.2rem;
+  }
+  .proses p {
+    font-size: 1.4rem;
+    line-height: 2rem;
+  }
+  .galeri {
+    height: 78.4rem;
+  }
+  .galeri div {
+    flex-direction: column;
+    gap: 1.4rem;
+    margin-top: 3rem;
+  }
+  .galeri img {
+    width: 35rem;
+    height: 21.4rem;
+  }
+  .kreator {
+    height: 35rem;
+  }
+  .kreator p {
+    margin-top: 2.2rem;
+    font-size: 1.4rem;
+    line-height: 2rem;
+  }
+  .kreator ul {
+    flex-direction: column;
+    gap: 0.9rem;
+    width: 35rem;
+    margin: 2.2rem auto 0;
+    font-size: 1.4rem;
+    line-height: 1.8rem;
+  }
+  .kreator li[aria-hidden] {
+    display: none;
+  }
+  .kreator li:nth-child(5) {
+    order: 1;
+  }
+  .kreator li {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+  .kreator li::before,
+  .kreator li::after {
+    content: "";
+    width: 1.2rem;
+    height: 1.2rem;
+    background: url("../asset/ui/bintang.svg") center / contain no-repeat;
+  }
+  .lyth {
+    left: 7.698rem;
+    top: 60.614rem;
+    width: 11.222rem;
+    height: 11.403rem;
+    transform: rotate(-174.3deg) scaleY(-1);
+  }
+  .token {
+    transform: rotate(-18.44deg);
+    outline-width: 0.1rem;
+    left: 34.2rem;
+    top: 133.072rem;
+    width: 6.236rem;
+    height: 6.236rem;
+  }
+  .martha {
+    left: 10.3rem;
+    top: 238.8rem;
+    width: 12.952rem;
+    height: 13.854rem;
+    transform: rotate(-168.28deg) scaleY(-1);
+  }
+}

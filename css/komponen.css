@@ -1,0 +1,473 @@
+.koleksi {
+  height: 95.4rem;
+}
+.carousel {
+  margin: 7rem auto 0;
+  position: relative;
+  width: 144rem;
+  left: 0;
+  aspect-ratio: 1440 / 682;
+  overflow: hidden;
+  touch-action: pan-y;
+  user-select: none;
+}
+.deretan img {
+  position: absolute;
+  object-fit: cover;
+  top: 8.21%;
+  width: 20.833%;
+  height: 68.035%;
+  outline: 0.4rem solid #fbbf24;
+  outline-offset: -0.4rem;
+  border-radius: 1.3rem;
+  opacity: 0.9;
+  pointer-events: none;
+}
+.deretan img:first-child {
+  left: -37.15%;
+}
+.deretan img:last-child {
+  left: 118.06%;
+}
+.deretan img:nth-child(3),
+.deretan img:nth-child(5) {
+  pointer-events: auto;
+  cursor: pointer;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .deretan img {
+    transition:
+      left 0.3s ease-out,
+      top 0.3s ease-out,
+      width 0.3s ease-out,
+      height 0.3s ease-out,
+      opacity 0.3s ease-out;
+  }
+}
+.deretan img:nth-child(2) {
+  left: -11.944%;
+  opacity: 0.72;
+}
+.deretan img:nth-child(3) {
+  left: 11.667%;
+}
+.deretan img:nth-child(4) {
+  left: 37.083%;
+  top: 0;
+  width: 25.833%;
+  height: 84.457%;
+  opacity: 1;
+  border-radius: 1.6rem;
+  box-shadow: 0 1.8rem 3.2rem rgba(0, 0, 0, 0.47);
+}
+.deretan img:nth-child(5) {
+  left: 67.43%;
+}
+.deretan img:nth-child(6) {
+  left: 92.847%;
+  opacity: 0.72;
+}
+.kontrol {
+  position: absolute;
+  bottom: 0;
+  left: 36.389%;
+  width: 27.222%;
+  height: 8.505%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #e2e8f0;
+}
+.kontrol button {
+  background: center / contain no-repeat;
+  height: 100%;
+  aspect-ratio: 1;
+  position: relative;
+  border-radius: 50%;
+}
+.kontrol button::before {
+  content: "";
+  position: absolute;
+  top: -0.8rem;
+  right: -0.8rem;
+  bottom: -0.8rem;
+  left: -0.8rem;
+}
+.kontrol .sebelumnya {
+  background-image: url("../asset/ui/kiri.svg");
+}
+.kontrol .berikutnya {
+  background-image: url("../asset/ui/kanan.svg");
+}
+.indikator {
+  display: flex;
+  justify-content: center;
+  gap: 0.77em;
+  margin-bottom: 1em;
+}
+.indikator i {
+  width: 0.846em;
+  height: 0.615em;
+  border-radius: 1em;
+  background: rgba(255, 255, 255, 0.35);
+}
+.indikator .aktif {
+  width: 2.615em;
+  background: var(--kuning);
+}
+section.komponen {
+  height: 143.5rem;
+}
+.isi-kotak {
+  position: absolute;
+  width: 159.7rem;
+  left: -13.8rem;
+  top: 16.8rem;
+}
+.karakter {
+  height: 59.2rem;
+}
+.karakter ul {
+  position: relative;
+  left: 0;
+  margin: 6rem auto 0;
+  width: 134.98rem;
+}
+.karakter li {
+  position: absolute;
+  width: 34.6rem;
+}
+.karakter img {
+  width: 124.28%;
+  margin: -12.14%;
+}
+.karakter li:nth-child(2) {
+  left: 25.096rem;
+}
+.karakter li:nth-child(3) {
+  left: 50.192rem;
+}
+.karakter li:nth-child(4) {
+  left: 75.288rem;
+  top: 0;
+}
+.karakter li:nth-child(5) {
+  left: 100.384rem;
+  top: 0;
+}
+.inventaris {
+  height: 88.3rem;
+}
+table {
+  width: 124.8rem;
+  margin: 5.6rem auto 0;
+  font-size: 1.5rem;
+  text-align: left;
+  line-height: 2.2rem;
+  color: #e2e8f0;
+  font-weight: 400;
+  background: rgba(20, 27, 71, 0.94);
+  border: 0.15rem solid rgba(120, 169, 221, 0.65);
+  box-shadow: 0 1rem 2.4rem rgba(0, 0, 0, 0.4);
+  border-radius: 1.2rem;
+  overflow: hidden;
+  border-spacing: 0;
+  table-layout: fixed;
+}
+tr {
+  height: 5.3rem;
+  background: #171f54;
+}
+tr:nth-child(even) {
+  background: #1c2663;
+}
+thead tr {
+  height: 5.6rem;
+  background: #0e1338;
+  font-size: 1.6rem;
+  color: var(--kuning);
+}
+th,
+td {
+  border-bottom: 1px solid rgba(120, 169, 221, 0.25);
+}
+th:first-child {
+  padding-left: 2.8rem;
+  width: 27.2rem;
+}
+th:nth-child(2) {
+  width: 18.4rem;
+}
+tbody th {
+  color: white;
+}
+td:nth-child(2) {
+  font-weight: 600;
+  color: #91bae7;
+}
+td:last-child {
+  padding-right: 2.8rem;
+}
+th span {
+  display: none;
+}
+.igu {
+  left: 122.724rem;
+  top: 39.833rem;
+  width: 23.8rem;
+  height: 33.6rem;
+  transform: rotate(-9.93deg);
+}
+.nara {
+  left: 24.84rem;
+  top: 146.8rem;
+  width: 30.967rem;
+  height: 40.81rem;
+  transform: rotate(-172.32deg) scaleY(-1);
+}
+
+@media (max-width: 1099px) {
+  .koleksi {
+    height: 59rem;
+  }
+  .carousel {
+    margin: 3.6rem auto 0;
+    width: 89.28rem;
+    left: -6.2rem;
+  }
+  .deretan img {
+    outline: 0.248rem solid #fbbf24;
+    outline-offset: -0.248rem;
+    border-radius: 0.8rem;
+  }
+  .deretan img:nth-child(4) {
+    border-radius: 1rem;
+  }
+  .kontrol {
+    font-size: 0.806rem;
+  }
+  section.komponen {
+    height: 76.3rem;
+  }
+  .isi-kotak {
+    width: 83.044rem;
+    left: -3.12rem;
+    top: 6.88rem;
+  }
+  .karakter {
+    height: 66.9rem;
+  }
+  .karakter ul {
+    left: 1.865rem;
+    margin: 3.6rem auto 0;
+    width: 57.53rem;
+  }
+  .karakter li {
+    width: 23.525rem;
+  }
+  .karakter li:nth-child(2) {
+    left: 17rem;
+  }
+  .karakter li:nth-child(3) {
+    left: 34rem;
+  }
+  .karakter li:nth-child(4) {
+    left: 4rem;
+    top: 26.1rem;
+  }
+  .karakter li:nth-child(5) {
+    left: 21rem;
+    top: 26.1rem;
+  }
+  .inventaris {
+    height: 73.8rem;
+  }
+  table {
+    width: 70.4rem;
+    margin: 3.6rem auto 0;
+    font-size: 1.3rem;
+    line-height: 1.9rem;
+  }
+  tr {
+    height: 6.3rem;
+  }
+  thead tr {
+    height: 4.9rem;
+    font-size: 1.4rem;
+  }
+  th:first-child {
+    padding-left: 1.8rem;
+    width: 18rem;
+  }
+  th:nth-child(2) {
+    width: 12.4rem;
+  }
+  td:last-child {
+    padding-right: 1.8rem;
+  }
+  .igu {
+    left: 63.3rem;
+    top: 22.197rem;
+    width: 15.055rem;
+    height: 21.254rem;
+    transform: rotate(-15deg);
+  }
+  .nara {
+    left: 15.024rem;
+    top: 91.403rem;
+    width: 14.245rem;
+    height: 18.773rem;
+    transform: rotate(-172.32deg) scaleY(-1);
+  }
+}
+
+@media (max-width: 639px) {
+  .koleksi {
+    height: 36.3rem;
+  }
+  .carousel {
+    margin: 3rem auto 0;
+    width: 100%;
+    height: 24.9rem;
+    left: 0;
+  }
+  .deretan {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(48rem, 125%);
+    aspect-ratio: 1440 / 682;
+  }
+  .deretan img {
+    outline: 0.15rem solid #fbbf24;
+    outline-offset: -0.15rem;
+    border-radius: 0.5rem;
+  }
+  .deretan img:nth-child(4) {
+    border-radius: 0.6rem;
+  }
+  .kontrol {
+    left: 50%;
+    transform: translateX(-50%);
+    width: 24rem;
+    height: 4.4rem;
+    font-size: max(10px, 1.1rem);
+  }
+  .kontrol button {
+    height: 3.2rem;
+  }
+  .kontrol button::before {
+    top: -1rem;
+    right: -1rem;
+    bottom: -1rem;
+    left: -1rem;
+  }
+  .indikator {
+    margin-bottom: 0.5rem;
+  }
+  section.komponen {
+    height: 39rem;
+  }
+  .isi-kotak {
+    width: 37.44rem;
+    left: 0.78rem;
+    top: 6.18rem;
+  }
+  .karakter {
+    height: 152.6rem;
+  }
+  .karakter ul {
+    left: 0;
+    margin: 3.2rem auto 0;
+    width: 26rem;
+  }
+  .karakter li {
+    width: 26rem;
+  }
+  .karakter li:nth-child(2) {
+    left: 0;
+    top: 28.6rem;
+  }
+  .karakter li:nth-child(3) {
+    left: 0;
+    top: 57.2rem;
+  }
+  .karakter li:nth-child(4) {
+    left: 0;
+    top: 85.8rem;
+  }
+  .karakter li:nth-child(5) {
+    left: 0;
+    top: 114.4rem;
+  }
+  .inventaris {
+    height: 79.9rem;
+  }
+  table {
+    width: 35rem;
+    margin: 3rem auto 0;
+    display: block;
+  }
+  thead,
+  tbody {
+    display: block;
+  }
+  tr {
+    height: auto;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    padding: 1.2rem 1.3rem;
+    row-gap: 0.6rem;
+  }
+  thead tr {
+    height: 4.4rem;
+    font-size: 1.3rem;
+  }
+  th,
+  td {
+    border-bottom: 0;
+  }
+  th:first-child {
+    padding-left: 0;
+    width: auto;
+  }
+  th:nth-child(2) {
+    width: auto;
+  }
+  tbody th {
+    font-size: 1.5rem;
+    line-height: 2rem;
+  }
+  td:nth-child(2) {
+    font-size: 1.2rem;
+  }
+  td:last-child {
+    padding-right: 0;
+    grid-column: 1 / -1;
+  }
+  th span {
+    display: inline;
+  }
+  thead th:last-child {
+    display: none;
+  }
+  tbody tr {
+    border-top: 0.1rem solid rgba(120, 169, 221, 0.25);
+  }
+  .igu {
+    left: 31.261rem;
+    top: 17.586rem;
+    width: 8.586rem;
+    height: 12.121rem;
+    transform: rotate(-16.19deg);
+  }
+  .nara {
+    left: 6.874rem;
+    top: 65.493rem;
+    width: 7.432rem;
+    height: 9.794rem;
+    transform: rotate(-172.32deg) scaleY(-1);
+  }
+}

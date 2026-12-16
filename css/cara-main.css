@@ -1,0 +1,400 @@
+.persiapan {
+  height: 168rem;
+}
+.persiapan ol {
+  margin: 6.4rem 0 0 17.5rem;
+  text-align: left;
+  counter-reset: langkah;
+}
+.persiapan li {
+  counter-increment: langkah;
+  display: grid;
+  grid-template-columns: auto 65.8rem;
+  column-gap: 1.6rem;
+  justify-content: start;
+  align-content: start;
+  min-height: 13.5rem;
+}
+.persiapan li::before {
+  content: counter(langkah);
+  grid-row: span 2;
+  color: var(--kuning);
+  font-size: 10.4rem;
+  line-height: 0.68;
+  font-weight: 700;
+}
+.persiapan li:first-child p {
+  width: 62.5rem;
+}
+.persiapan li:last-child p {
+  width: 68.2rem;
+}
+.persiapan h3 {
+  font-size: 2.4rem;
+  line-height: 3.2rem;
+  margin-bottom: 0.7rem;
+}
+.persiapan p {
+  font-size: 2rem;
+  line-height: 3rem;
+}
+.setup {
+  position: absolute;
+  left: 0;
+  top: 73.2rem;
+  width: 169rem;
+}
+.fase {
+  height: 52.5rem;
+}
+.fase ol {
+  margin: 6.4rem auto 0;
+  display: grid;
+  grid-template-columns: repeat(4, 29rem);
+  width: 126.7rem;
+  gap: 4.4rem;
+  justify-items: center;
+}
+.fase li {
+  width: 29rem;
+  height: 25.918rem;
+  text-align: left;
+  padding: 10.754rem 0 0 1.238rem;
+  background: center / 100% 100% no-repeat;
+}
+.fase li:nth-child(1) {
+  background-image: url("../asset/ilustrasi/fase-1.svg");
+}
+.fase li:nth-child(2) {
+  background-image: url("../asset/ilustrasi/fase-2.svg");
+}
+.fase li:nth-child(3) {
+  background-image: url("../asset/ilustrasi/fase-3.svg");
+}
+.fase li:nth-child(4) {
+  background-image: url("../asset/ilustrasi/fase-4.svg");
+  width: 26.54rem;
+  justify-self: start;
+}
+.fase h3 {
+  font-size: 2.8rem;
+  line-height: 3.5rem;
+  height: 4rem;
+}
+.fase small {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #fbbf24;
+  vertical-align: -0.7rem;
+  margin-left: 0.5rem;
+  line-height: 1.8rem;
+}
+.fase p {
+  width: 18.95rem;
+  font-size: 1.5rem;
+  line-height: 2.2rem;
+  margin-top: 1.5rem;
+}
+.fase li:first-child p {
+  width: 22.2rem;
+  margin-top: 2.7rem;
+}
+.fase li:last-child p {
+  width: 24.6rem;
+  margin-top: 3.8rem;
+}
+.hasil {
+  height: 49.9rem;
+}
+.hasil div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15.88rem;
+  margin-top: 6.4rem;
+}
+.hasil p {
+  width: 45.91rem;
+  font-size: 2rem;
+  line-height: 3rem;
+  padding: 9.938rem 2.1rem 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: center / 105.23% auto no-repeat;
+}
+.hasil .menang {
+  height: 23.26rem;
+  background-image: url("../asset/ilustrasi/menang.webp");
+}
+.hasil .kalah {
+  height: 21.34rem;
+  background-image: url("../asset/ilustrasi/kalah.webp");
+  padding-top: 11.02rem;
+}
+#rulebook {
+  height: 140.2rem;
+}
+.panduan {
+  width: 104.1rem;
+  height: 73.5rem;
+  margin: 6rem auto 5.6rem;
+  border-radius: 0.8rem;
+  outline: 0.4rem solid var(--kuning);
+}
+#rulebook .unduh {
+  margin: auto;
+  width: 53.4rem;
+  height: 10rem;
+  font-size: 3.2rem;
+  padding-right: 1.6rem;
+}
+.lyth {
+  left: 31.59rem;
+  top: 28.709rem;
+  width: 42.409rem;
+  height: 50.283rem;
+  transform: rotate(-174.3deg) scaleY(-1);
+}
+.martha {
+  left: 101.6rem;
+  top: 80.1rem;
+  width: 41.487rem;
+  height: 58.623rem;
+  transform: rotate(-11.72deg);
+}
+.skull {
+  left: -2.21rem;
+  top: 33.531rem;
+  width: 17.043rem;
+  height: 17.043rem;
+  transform: rotate(15.51deg);
+  outline-width: 0.348rem;
+  filter: blur(0.12rem);
+}
+.api-kanan {
+  left: 134.514rem;
+  top: -12.5rem;
+  width: 19.536rem;
+  height: 19.536rem;
+  transform: rotate(23.02deg);
+}
+
+@media (max-width: 1099px) {
+  .persiapan {
+    height: 103.6rem;
+  }
+  .persiapan ol {
+    margin: 3.6rem 0 0 3.2rem;
+  }
+  .persiapan li {
+    grid-template-columns: auto 41.2rem;
+    min-height: 9.4rem;
+  }
+  .persiapan li::before {
+    font-size: 6rem;
+  }
+  .persiapan li:first-child p {
+    width: auto;
+  }
+  .persiapan li:last-child p {
+    width: auto;
+  }
+  .persiapan h3 {
+    font-size: 1.8rem;
+    line-height: 2.4rem;
+    margin-bottom: 0.4rem;
+  }
+  .persiapan p {
+    font-size: 1.5rem;
+    line-height: 2.2rem;
+  }
+  .setup {
+    left: 1.554rem;
+    top: 56.785rem;
+    width: 79.43rem;
+  }
+  .fase {
+    height: 71.5rem;
+  }
+  .fase ol {
+    margin: 4rem auto 0;
+    grid-template-columns: repeat(2, 29rem);
+    width: 61.4rem;
+    gap: 2.5rem 3.4rem;
+  }
+  .hasil {
+    height: 34.4rem;
+  }
+  .hasil div {
+    gap: 3.168rem;
+    margin-top: 4.4rem;
+  }
+  .hasil p {
+    width: 33.055rem;
+    font-size: 1.44rem;
+    line-height: 2.2rem;
+    padding: 7.155rem 1.5rem 0;
+  }
+  .hasil .menang {
+    height: 16.867rem;
+  }
+  .hasil .kalah {
+    height: 15.444rem;
+    padding-top: 7.933rem;
+  }
+  #rulebook {
+    height: 91.4rem;
+  }
+  .panduan {
+    width: 70.4rem;
+    height: 49.7rem;
+    margin: 3.6rem auto 4rem;
+    border-radius: 0.54rem;
+    outline: 0.27rem solid var(--kuning);
+  }
+  #rulebook .unduh {
+    width: 36.31rem;
+    height: 6.8rem;
+    font-size: 2.176rem;
+    padding-right: 1.1rem;
+  }
+  .lyth {
+    left: 19.907rem;
+    top: 18.536rem;
+    width: 19.508rem;
+    height: 23.13rem;
+    transform: rotate(-174.3deg) scaleY(-1);
+  }
+  .martha {
+    left: 53.9rem;
+    top: 55.736rem;
+    width: 22.826rem;
+    height: 32.254rem;
+    transform: rotate(-11.72deg);
+  }
+  .skull {
+    left: -2.53rem;
+    top: 60.4rem;
+    width: 9.235rem;
+    height: 9.235rem;
+    filter: blur(0.095rem);
+  }
+  .api-kanan {
+    left: 72.784rem;
+    top: 4.1rem;
+    width: 11.722rem;
+    height: 11.722rem;
+  }
+}
+
+@media (max-width: 639px) {
+  .persiapan {
+    height: 80rem;
+  }
+  .persiapan ol {
+    margin: 3rem 0 0 2rem;
+  }
+  .persiapan li {
+    grid-template-columns: 3.6rem 29.6rem;
+    column-gap: 1.4rem;
+    min-height: 10.2rem;
+  }
+  .persiapan li::before {
+    font-size: 4rem;
+    align-self: start;
+    text-align: center;
+    margin-top: 1.9rem;
+  }
+  .persiapan h3 {
+    font-size: 1.6rem;
+    line-height: 2.2rem;
+  }
+  .persiapan p {
+    font-size: 1.4rem;
+    line-height: 2rem;
+  }
+  .setup {
+    left: 2.124rem;
+    top: 57.26rem;
+    width: 35.335rem;
+  }
+  .fase {
+    height: 120.47rem;
+  }
+  .fase ol {
+    margin: 3rem auto 0;
+    grid-template-columns: 1fr;
+    width: 35rem;
+    gap: 1.8rem;
+  }
+  .fase li:nth-child(4) {
+    justify-self: center;
+  }
+  .hasil {
+    height: 46.26rem;
+  }
+  .hasil div {
+    gap: 1.8rem;
+    flex-direction: column;
+    margin-top: 3rem;
+  }
+  .hasil p {
+    width: 34rem;
+    font-size: 1.4rem;
+    line-height: 2rem;
+    padding: 7.36rem 1.6rem 0;
+  }
+  .hasil .menang {
+    height: 17.225rem;
+  }
+  .hasil .kalah {
+    height: 15.803rem;
+    padding-top: 8.16rem;
+  }
+  #rulebook {
+    height: 51.27rem;
+  }
+  .panduan {
+    width: 35rem;
+    height: 24.7rem;
+    margin: 3rem auto 2.4rem;
+    border-radius: 0.27rem;
+    outline: 0.135rem solid var(--kuning);
+  }
+  #rulebook .unduh {
+    width: 22.4rem;
+    height: 4.19rem;
+    font-size: 1.342rem;
+    padding-right: 0.7rem;
+  }
+  .lyth {
+    left: 11.385rem;
+    top: 16.714rem;
+    width: 13.14rem;
+    height: 14.705rem;
+    transform: rotate(-166.29deg) scaleY(-1);
+  }
+  .martha {
+    left: 30.8rem;
+    top: 86.29rem;
+    width: 9.796rem;
+    height: 13.843rem;
+    transform: rotate(-11.72deg);
+  }
+  .skull {
+    left: -0.363rem;
+    top: 29.57rem;
+    width: 4.251rem;
+    height: 4.251rem;
+    outline-width: 0.1rem;
+    filter: blur(0.015rem);
+  }
+  .api-kanan {
+    left: 35.6rem;
+    top: 5.2rem;
+    width: 4.2rem;
+    height: 4.2rem;
+    transform: rotate(-18.44deg);
+  }
+}
